@@ -3,4 +3,6 @@
 
 Esta serie de libros cuentan la historia de un hacker de los que hay pocos.
 
-**Raúl Serrano**, alumno de Git.
+**Fernando Cordon**, profesor de Git, de Apps y Webs
+
+
